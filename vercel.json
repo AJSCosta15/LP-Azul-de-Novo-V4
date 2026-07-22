@@ -1,4 +1,14 @@
 {
+  "rewrites": [
+    {
+      "source": "/v4",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/v4/:match*",
+      "destination": "/:match*"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
